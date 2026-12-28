@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.*token*.json
+*.pem
+*.key
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+.coverage
+.pytest_cache/
+.ruff_cache/
